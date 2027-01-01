@@ -9,6 +9,7 @@ Target Detection via Hierarchical Knowledge Distillation</h3>
 [![Task](https://img.shields.io/badge/Task-Point--Supervised%20ISTD-orange)](#)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
+[arXiv](https://ijcai.org/proceedings/2026/224)
 [arXiv](http://arxiv.org/abs/2605.14346)
 
 </div>
